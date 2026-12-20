@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "拾光·工具开关",
+    "description": "主格工具按需开关：默认 lite 隐藏重工具，省每轮工具定义 token；main_tools_switch 随时切 full/lite。"
+  }
+}

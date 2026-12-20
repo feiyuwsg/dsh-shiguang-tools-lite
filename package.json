@@ -1,0 +1,47 @@
+{
+  "name": "dsh-shiguang-tools-lite",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+  },
+  "description": "On-demand tool switch for 拾光 persona runtime main sessions.",
+  "files": [
+    "index.js",
+    "dsh.bundle.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./dsh.bundle.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "author": "DD",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "tools",
+    "lite"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/feiyuwsg/dsh-shiguang-tools-lite.git"
+  },
+  "homepage": "https://github.com/feiyuwsg/dsh-shiguang-tools-lite",
+  "bugs": {
+    "url": "https://github.com/feiyuwsg/dsh-shiguang-tools-lite/issues"
+  }
+}

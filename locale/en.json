@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Shiguang Tools Lite",
+    "description": "On-demand tool switch for the main session: lite hides heavy tools to save per-turn tool definition tokens; main_tools_switch flips to full/lite."
+  }
+}
